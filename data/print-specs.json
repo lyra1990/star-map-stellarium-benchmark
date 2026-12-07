@@ -1,0 +1,71 @@
+{
+  "source": "Zenith Star Map (https://starmap.fly/printable-star-map)",
+  "colorSpace": "sRGB",
+  "formats": [
+    {
+      "id": "8x10",
+      "label": "8x10 in (US Frame)",
+      "widthMm": 203.2,
+      "heightMm": 254.0,
+      "png300Ppi": { "width": 2400, "height": 3000 },
+      "cropMarks": false,
+      "scaleBarMm": null
+    },
+    {
+      "id": "us-letter",
+      "label": "US Letter 8x10 Trim Sheet (8.5x11 in)",
+      "widthMm": 215.9,
+      "heightMm": 279.4,
+      "innerTrimMm": { "width": 203.2, "height": 254.0 },
+      "png300Ppi": { "width": 2550, "height": 3300 },
+      "cropMarks": true,
+      "scaleBarMm": 50.8,
+      "scaleBarInches": 2.0
+    },
+    {
+      "id": "a4",
+      "label": "A4 (International)",
+      "widthMm": 210.0,
+      "heightMm": 297.0,
+      "png300Ppi": { "width": 2480, "height": 3508 },
+      "cropMarks": false,
+      "scaleBarMm": null
+    },
+    {
+      "id": "11x14",
+      "label": "11x14 in (Medium Frame)",
+      "widthMm": 279.4,
+      "heightMm": 355.6,
+      "png300Ppi": { "width": 3300, "height": 4200 },
+      "cropMarks": false,
+      "scaleBarMm": null
+    },
+    {
+      "id": "16x20",
+      "label": "16x20 in (Gallery Wall)",
+      "widthMm": 406.4,
+      "heightMm": 508.0,
+      "png300Ppi": { "width": 4800, "height": 6000 },
+      "cropMarks": false,
+      "scaleBarMm": null
+    },
+    {
+      "id": "18x24",
+      "label": "18x24 in (Statement Poster)",
+      "widthMm": 457.2,
+      "heightMm": 609.6,
+      "png300Ppi": { "width": 5400, "height": 7200 },
+      "cropMarks": false,
+      "scaleBarMm": null
+    },
+    {
+      "id": "a3",
+      "label": "A3 (Large International)",
+      "widthMm": 297.0,
+      "heightMm": 420.0,
+      "png300Ppi": { "width": 3508, "height": 4961 },
+      "cropMarks": false,
+      "scaleBarMm": null
+    }
+  ]
+}

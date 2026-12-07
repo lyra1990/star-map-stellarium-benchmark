@@ -1,0 +1,22 @@
+{
+  "name": "star-map-stellarium-benchmark",
+  "version": "1.0.0",
+  "description": "Zero-dependency IAU 2006 P03 / IAU 2000B astronomical star map benchmark & Stellarium Alt/Az verification CLI (0.00004 deg max diff across 8 global scenarios)",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://starmap.fly/",
+  "scripts": {
+    "verify": "node cli.mjs verify"
+  },
+  "keywords": [
+    "star-map",
+    "astronomy",
+    "stellarium",
+    "hipparcos",
+    "iau-2006",
+    "precession",
+    "nutation",
+    "custom-star-map",
+    "printable-star-map"
+  ]
+}

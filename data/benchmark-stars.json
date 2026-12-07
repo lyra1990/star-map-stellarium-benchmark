@@ -1,0 +1,118 @@
+{
+  "catalog": "ESA Hipparcos / Bright Star J2000.0 ICRS (BSD-3-Clause subset for benchmark verification)",
+  "count": 16,
+  "stars": [
+    {
+      "hip": 11767,
+      "raDeg": 37.9545,
+      "decDeg": 89.2641,
+      "mag": 1.97,
+      "name": "Polaris"
+    },
+    {
+      "hip": 21421,
+      "raDeg": 68.9802,
+      "decDeg": 16.5093,
+      "mag": 0.87,
+      "name": "Aldebaran"
+    },
+    {
+      "hip": 24436,
+      "raDeg": 78.6345,
+      "decDeg": -8.2016,
+      "mag": 0.18,
+      "name": "Rigel"
+    },
+    {
+      "hip": 24608,
+      "raDeg": 79.1723,
+      "decDeg": 45.998,
+      "mag": 0.08,
+      "name": "Capella"
+    },
+    {
+      "hip": 27989,
+      "raDeg": 88.7929,
+      "decDeg": 7.4071,
+      "mag": 0.45,
+      "name": "Betelgeuse"
+    },
+    {
+      "hip": 32349,
+      "raDeg": 101.2872,
+      "decDeg": -16.7161,
+      "mag": -1.44,
+      "name": "Sirius"
+    },
+    {
+      "hip": 37279,
+      "raDeg": 114.8255,
+      "decDeg": 5.225,
+      "mag": 0.4,
+      "name": "Procyon"
+    },
+    {
+      "hip": 37826,
+      "raDeg": 116.329,
+      "decDeg": 28.0262,
+      "mag": 1.16,
+      "name": "Pollux"
+    },
+    {
+      "hip": 60718,
+      "raDeg": 186.6496,
+      "decDeg": -63.0991,
+      "mag": 0.77,
+      "name": "Acrux"
+    },
+    {
+      "hip": 65474,
+      "raDeg": 201.2982,
+      "decDeg": -11.1613,
+      "mag": 0.98,
+      "name": "Spica"
+    },
+    {
+      "hip": 69673,
+      "raDeg": 213.9153,
+      "decDeg": 19.1824,
+      "mag": -0.05,
+      "name": "Arcturus"
+    },
+    {
+      "hip": 71683,
+      "raDeg": 219.9021,
+      "decDeg": -60.834,
+      "mag": -0.01,
+      "name": "Rigil Kentaurus"
+    },
+    {
+      "hip": 80763,
+      "raDeg": 247.3519,
+      "decDeg": -26.432,
+      "mag": 1.06,
+      "name": "Antares"
+    },
+    {
+      "hip": 91262,
+      "raDeg": 279.2347,
+      "decDeg": 38.7837,
+      "mag": 0.03,
+      "name": "Vega"
+    },
+    {
+      "hip": 97649,
+      "raDeg": 297.6958,
+      "decDeg": 8.8683,
+      "mag": 0.76,
+      "name": "Altair"
+    },
+    {
+      "hip": 102098,
+      "raDeg": 310.358,
+      "decDeg": 45.2803,
+      "mag": 1.25,
+      "name": "Deneb"
+    }
+  ]
+}

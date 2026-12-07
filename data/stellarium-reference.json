@@ -1,0 +1,620 @@
+{
+  "verifiedDate": "2026-12-05",
+  "engineVersion": "zenith-astro-1.0 (IAU 2006 P03 + IAU 2000B + Capitaine 2003)",
+  "catalogVersion": "Hipparcos / Bright Star (V <= 6.0, BSD-3-Clause)",
+  "stellariumCommit": "f06bef36fad0f1d6cfbfbf96b1f32479b02187ba",
+  "stellariumReferenceFiles": [
+    "src/core/planetsephems/precession.c",
+    "src/core/planetsephems/sidereal_time.c"
+  ],
+  "sharedInputs": "Same J2000.0 ICRS RA/Dec (proper motion omitted), observer lat/lon, JD(UT), and JDE fed to both Zenith TypeScript engine and a C harness linked against Stellarium reference files",
+  "referenceModel": "Stellarium C reference (Vondrák 2011 precession + IAU 2000B nutation + Capitaine 2003 GMST, Refraction OFF)",
+  "thresholdDeg": 0.05,
+  "prdThresholdDeg": 0.5,
+  "passed": true,
+  "scenariosCount": 8,
+  "totalStarsChecked": 41,
+  "globalMaxAngularErrorDeg": 0.00004,
+  "globalMaxAngularErrorArcsec": 0.14,
+  "dstChecks": {
+    "springForwardSkippedPassed": true,
+    "fallBackAmbiguousDetected": true
+  },
+  "scenarios": [
+    {
+      "id": "london-2020-02-14",
+      "label": "London (Northern Winter · Sample 1)",
+      "category": "Northern Hemisphere",
+      "city": "London, United Kingdom",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "timezone": "Europe/London",
+      "localDate": "2020-02-14",
+      "localTime": "21:00",
+      "utcIso": "2020-02-14T21:00:00.000Z",
+      "offsetLabel": "GMT (UTC+00:00)",
+      "dstStatus": "ok",
+      "gastErrorArcsec": 0.12,
+      "maxAngularErrorDeg": 0.00001,
+      "stars": [
+        {
+          "hip": 32349,
+          "name": "Sirius",
+          "mag": -1.44,
+          "zenithAltDeg": 21.7252,
+          "zenithAzDeg": 177.6418,
+          "stellariumAltDeg": 21.7252,
+          "stellariumAzDeg": 177.6418,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 27989,
+          "name": "Betelgeuse",
+          "mag": 0.45,
+          "zenithAltDeg": 45.1103,
+          "zenithAzDeg": 194.3507,
+          "stellariumAltDeg": 45.1103,
+          "stellariumAzDeg": 194.3507,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.01
+        },
+        {
+          "hip": 24436,
+          "name": "Rigel",
+          "mag": 0.18,
+          "zenithAltDeg": 27.7923,
+          "zenithAzDeg": 202.8965,
+          "stellariumAltDeg": 27.7923,
+          "stellariumAzDeg": 202.8965,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 21421,
+          "name": "Aldebaran",
+          "mag": 0.87,
+          "zenithAltDeg": 47.7192,
+          "zenithAzDeg": 225.3552,
+          "stellariumAltDeg": 47.7192,
+          "stellariumAzDeg": 225.3552,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.03
+        },
+        {
+          "hip": 24608,
+          "name": "Capella",
+          "mag": 0.08,
+          "zenithAltDeg": 75.9681,
+          "zenithAzDeg": 254.719,
+          "stellariumAltDeg": 75.9681,
+          "stellariumAzDeg": 254.719,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        },
+        {
+          "hip": 11767,
+          "name": "Polaris",
+          "mag": 1.97,
+          "zenithAltDeg": 51.8784,
+          "zenithAzDeg": 359.1336,
+          "stellariumAltDeg": 51.8784,
+          "stellariumAzDeg": 359.1335,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.05
+        }
+      ]
+    },
+    {
+      "id": "sydney-2022-06-18",
+      "label": "Sydney (Southern Winter · Sample 2)",
+      "category": "Southern Hemisphere",
+      "city": "Sydney, Australia",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "timezone": "Australia/Sydney",
+      "localDate": "2022-06-18",
+      "localTime": "21:00",
+      "utcIso": "2022-06-18T11:00:00.000Z",
+      "offsetLabel": "GMT+10 (UTC+10:00)",
+      "dstStatus": "ok",
+      "gastErrorArcsec": 0.096,
+      "maxAngularErrorDeg": 0.00001,
+      "stars": [
+        {
+          "hip": 71683,
+          "name": "Rigil Kentaurus",
+          "mag": -0.01,
+          "zenithAltDeg": 62.8891,
+          "zenithAzDeg": 182.7179,
+          "stellariumAltDeg": 62.8891,
+          "stellariumAzDeg": 182.7179,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        },
+        {
+          "hip": 60718,
+          "name": "Acrux",
+          "mag": 0.77,
+          "zenithAltDeg": 53.177,
+          "zenithAzDeg": 206.1649,
+          "stellariumAltDeg": 53.177,
+          "stellariumAzDeg": 206.165,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        },
+        {
+          "hip": 80763,
+          "name": "Antares",
+          "mag": 1.06,
+          "zenithAltDeg": 67.3789,
+          "zenithAzDeg": 77.6102,
+          "stellariumAltDeg": 67.3789,
+          "stellariumAzDeg": 77.6102,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 65474,
+          "name": "Spica",
+          "mag": 0.98,
+          "zenithAltDeg": 60.1946,
+          "zenithAzDeg": 314.2567,
+          "stellariumAltDeg": 60.1945,
+          "stellariumAzDeg": 314.2567,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        },
+        {
+          "hip": 69673,
+          "name": "Arcturus",
+          "mag": -0.05,
+          "zenithAltDeg": 36.4065,
+          "zenithAzDeg": 349.7685,
+          "stellariumAltDeg": 36.4065,
+          "stellariumAzDeg": 349.7685,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.03
+        }
+      ]
+    },
+    {
+      "id": "newyork-2020-02-29",
+      "label": "New York (Leap Day · 29 Feb 2020)",
+      "category": "Leap Day",
+      "city": "New York, United States",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "timezone": "America/New_York",
+      "localDate": "2020-02-29",
+      "localTime": "21:30",
+      "utcIso": "2020-03-01T02:30:00.000Z",
+      "offsetLabel": "EST (UTC-05:00)",
+      "dstStatus": "ok",
+      "gastErrorArcsec": 0.098,
+      "maxAngularErrorDeg": 0.00001,
+      "stars": [
+        {
+          "hip": 32349,
+          "name": "Sirius",
+          "mag": -1.44,
+          "zenithAltDeg": 29.2247,
+          "zenithAzDeg": 203.5399,
+          "stellariumAltDeg": 29.2247,
+          "stellariumAzDeg": 203.5399,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.01
+        },
+        {
+          "hip": 27989,
+          "name": "Betelgeuse",
+          "mag": 0.45,
+          "zenithAltDeg": 45.1365,
+          "zenithAzDeg": 231.4302,
+          "stellariumAltDeg": 45.1365,
+          "stellariumAzDeg": 231.4302,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.01
+        },
+        {
+          "hip": 37279,
+          "name": "Procyon",
+          "mag": 0.4,
+          "zenithAltDeg": 53.7888,
+          "zenithAzDeg": 193.1648,
+          "stellariumAltDeg": 53.7888,
+          "stellariumAzDeg": 193.1648,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.01
+        },
+        {
+          "hip": 24608,
+          "name": "Capella",
+          "mag": 0.08,
+          "zenithAltDeg": 58.4664,
+          "zenithAzDeg": 294.3756,
+          "stellariumAltDeg": 58.4664,
+          "stellariumAzDeg": 294.3756,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.03
+        },
+        {
+          "hip": 37826,
+          "name": "Pollux",
+          "mag": 1.16,
+          "zenithAltDeg": 76.2782,
+          "zenithAzDeg": 203.7794,
+          "stellariumAltDeg": 76.2782,
+          "stellariumAzDeg": 203.7794,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        }
+      ]
+    },
+    {
+      "id": "tokyo-2024-08-15",
+      "label": "Tokyo (Northern Summer Triangle)",
+      "category": "East Asia · Summer",
+      "city": "Tokyo, Japan",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "timezone": "Asia/Tokyo",
+      "localDate": "2024-08-15",
+      "localTime": "22:00",
+      "utcIso": "2024-08-15T13:00:00.000Z",
+      "offsetLabel": "GMT+9 (UTC+09:00)",
+      "dstStatus": "ok",
+      "gastErrorArcsec": 0.126,
+      "maxAngularErrorDeg": 0.00001,
+      "stars": [
+        {
+          "hip": 91262,
+          "name": "Vega",
+          "mag": 0.03,
+          "zenithAltDeg": 74.0896,
+          "zenithAzDeg": 287.1834,
+          "stellariumAltDeg": 74.0896,
+          "stellariumAzDeg": 287.1834,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        },
+        {
+          "hip": 102098,
+          "name": "Deneb",
+          "mag": 1.25,
+          "zenithAltDeg": 76.9814,
+          "zenithAzDeg": 38.3988,
+          "stellariumAltDeg": 76.9814,
+          "stellariumAzDeg": 38.3988,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        },
+        {
+          "hip": 97649,
+          "name": "Altair",
+          "mag": 0.76,
+          "zenithAltDeg": 63.2355,
+          "zenithAzDeg": 182.3843,
+          "stellariumAltDeg": 63.2355,
+          "stellariumAzDeg": 182.3843,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 69673,
+          "name": "Arcturus",
+          "mag": -0.05,
+          "zenithAltDeg": 15.0179,
+          "zenithAzDeg": 282.9303,
+          "stellariumAltDeg": 15.0179,
+          "stellariumAzDeg": 282.9304,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.05
+        },
+        {
+          "hip": 80763,
+          "name": "Antares",
+          "mag": 1.06,
+          "zenithAltDeg": 11.1865,
+          "zenithAzDeg": 225.4412,
+          "stellariumAltDeg": 11.1865,
+          "stellariumAzDeg": 225.4412,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        }
+      ]
+    },
+    {
+      "id": "losangeles-2024-11-03-dst",
+      "label": "Los Angeles (DST Fall-Back Ambiguous Hour)",
+      "category": "DST Boundary (PST)",
+      "city": "Los Angeles, United States",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "timezone": "America/Los_Angeles",
+      "localDate": "2024-11-03",
+      "localTime": "01:30",
+      "utcIso": "2024-11-03T09:30:00.000Z",
+      "offsetLabel": "PST (UTC-08:00)",
+      "dstStatus": "ambiguous",
+      "gastErrorArcsec": 0.1,
+      "maxAngularErrorDeg": 0.00001,
+      "stars": [
+        {
+          "hip": 27989,
+          "name": "Betelgeuse",
+          "mag": 0.45,
+          "zenithAltDeg": 56.6599,
+          "zenithAzDeg": 138.0727,
+          "stellariumAltDeg": 56.6599,
+          "stellariumAzDeg": 138.0727,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.01
+        },
+        {
+          "hip": 24436,
+          "name": "Rigel",
+          "mag": 0.18,
+          "zenithAltDeg": 46.3805,
+          "zenithAzDeg": 163.3182,
+          "stellariumAltDeg": 46.3805,
+          "stellariumAzDeg": 163.3182,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 21421,
+          "name": "Aldebaran",
+          "mag": 0.87,
+          "zenithAltDeg": 72.4216,
+          "zenithAzDeg": 173.8204,
+          "stellariumAltDeg": 72.4216,
+          "stellariumAzDeg": 173.8204,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.03
+        },
+        {
+          "hip": 24608,
+          "name": "Capella",
+          "mag": 0.08,
+          "zenithAltDeg": 74.8338,
+          "zenithAzDeg": 34.233,
+          "stellariumAltDeg": 74.8338,
+          "stellariumAzDeg": 34.233,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.03
+        },
+        {
+          "hip": 11767,
+          "name": "Polaris",
+          "mag": 1.97,
+          "zenithAltDeg": 34.639,
+          "zenithAzDeg": 359.7182,
+          "stellariumAltDeg": 34.6391,
+          "stellariumAzDeg": 359.7181,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        }
+      ]
+    },
+    {
+      "id": "reykjavik-2025-12-21",
+      "label": "Reykjavik (High Latitude 64° N · Solstice)",
+      "category": "High Latitude",
+      "city": "Reykjavik, Iceland",
+      "lat": 64.1466,
+      "lon": -21.9426,
+      "timezone": "Atlantic/Reykjavik",
+      "localDate": "2025-12-21",
+      "localTime": "22:00",
+      "utcIso": "2025-12-21T22:00:00.000Z",
+      "offsetLabel": "GMT (UTC+00:00)",
+      "dstStatus": "ok",
+      "gastErrorArcsec": 0.103,
+      "maxAngularErrorDeg": 0.00001,
+      "stars": [
+        {
+          "hip": 11767,
+          "name": "Polaris",
+          "mag": 1.97,
+          "zenithAltDeg": 64.7675,
+          "zenithAzDeg": 0.1936,
+          "stellariumAltDeg": 64.7675,
+          "stellariumAzDeg": 0.1935,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        },
+        {
+          "hip": 24608,
+          "name": "Capella",
+          "mag": 0.08,
+          "zenithAltDeg": 61.2327,
+          "zenithAzDeg": 109.2479,
+          "stellariumAltDeg": 61.2327,
+          "stellariumAzDeg": 109.2479,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.03
+        },
+        {
+          "hip": 21421,
+          "name": "Aldebaran",
+          "mag": 0.87,
+          "zenithAltDeg": 38.0542,
+          "zenithAzDeg": 141.7459,
+          "stellariumAltDeg": 38.0542,
+          "stellariumAzDeg": 141.7459,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 27989,
+          "name": "Betelgeuse",
+          "mag": 0.45,
+          "zenithAltDeg": 23.0749,
+          "zenithAzDeg": 123.8909,
+          "stellariumAltDeg": 23.0749,
+          "stellariumAzDeg": 123.8909,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.01
+        },
+        {
+          "hip": 37826,
+          "name": "Pollux",
+          "mag": 1.16,
+          "zenithAltDeg": 30.157,
+          "zenithAzDeg": 87.4438,
+          "stellariumAltDeg": 30.157,
+          "stellariumAzDeg": 87.4438,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.03
+        }
+      ]
+    },
+    {
+      "id": "capetown-1970-06-21",
+      "label": "Cape Town (1970 Historical Lower Bound)",
+      "category": "Historical 1970",
+      "city": "Cape Town, South Africa",
+      "lat": -33.9249,
+      "lon": 18.4241,
+      "timezone": "Africa/Johannesburg",
+      "localDate": "1970-06-21",
+      "localTime": "21:00",
+      "utcIso": "1970-06-21T19:00:00.000Z",
+      "offsetLabel": "GMT+2 (UTC+02:00)",
+      "dstStatus": "ok",
+      "gastErrorArcsec": 0.048,
+      "maxAngularErrorDeg": 0.00001,
+      "stars": [
+        {
+          "hip": 71683,
+          "name": "Rigil Kentaurus",
+          "mag": -0.01,
+          "zenithAltDeg": 62.9002,
+          "zenithAzDeg": 173.1732,
+          "stellariumAltDeg": 62.9002,
+          "stellariumAzDeg": 173.1732,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 60718,
+          "name": "Acrux",
+          "mag": 0.77,
+          "zenithAltDeg": 56.5244,
+          "zenithAzDeg": 201.7926,
+          "stellariumAltDeg": 56.5243,
+          "stellariumAzDeg": 201.7926,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 80763,
+          "name": "Antares",
+          "mag": 1.06,
+          "zenithAltDeg": 59.8613,
+          "zenithAzDeg": 84.6999,
+          "stellariumAltDeg": 59.8613,
+          "stellariumAzDeg": 84.6999,
+          "angularErrorDeg": 0,
+          "angularErrorArcsec": 0.01
+        },
+        {
+          "hip": 65474,
+          "name": "Spica",
+          "mag": 0.98,
+          "zenithAltDeg": 64.5644,
+          "zenithAzDeg": 331.4468,
+          "stellariumAltDeg": 64.5644,
+          "stellariumAzDeg": 331.4468,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        },
+        {
+          "hip": 69673,
+          "name": "Arcturus",
+          "mag": -0.05,
+          "zenithAltDeg": 36.7549,
+          "zenithAzDeg": 0.6945,
+          "stellariumAltDeg": 36.7549,
+          "stellariumAzDeg": 0.6945,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.02
+        }
+      ]
+    },
+    {
+      "id": "paris-2099-07-04",
+      "label": "Paris (2099 Future Upper Bound · Precession Test)",
+      "category": "Future 2099",
+      "city": "Paris, France",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "timezone": "Europe/Paris",
+      "localDate": "2099-07-04",
+      "localTime": "23:30",
+      "utcIso": "2099-07-04T21:30:00.000Z",
+      "offsetLabel": "GMT+2 (UTC+02:00)",
+      "dstStatus": "ok",
+      "gastErrorArcsec": 0.318,
+      "maxAngularErrorDeg": 0.00004,
+      "stars": [
+        {
+          "hip": 91262,
+          "name": "Vega",
+          "mag": 0.03,
+          "zenithAltDeg": 65.0984,
+          "zenithAzDeg": 101.5443,
+          "stellariumAltDeg": 65.0984,
+          "stellariumAzDeg": 101.5442,
+          "angularErrorDeg": 0.00002,
+          "angularErrorArcsec": 0.09
+        },
+        {
+          "hip": 102098,
+          "name": "Deneb",
+          "mag": 1.25,
+          "zenithAltDeg": 48.2704,
+          "zenithAzDeg": 69.5577,
+          "stellariumAltDeg": 48.2704,
+          "stellariumAzDeg": 69.5577,
+          "angularErrorDeg": 0.00003,
+          "angularErrorArcsec": 0.11
+        },
+        {
+          "hip": 97649,
+          "name": "Altair",
+          "mag": 0.76,
+          "zenithAltDeg": 31.9956,
+          "zenithAzDeg": 115.5156,
+          "stellariumAltDeg": 31.9956,
+          "stellariumAzDeg": 115.5156,
+          "angularErrorDeg": 0.00001,
+          "angularErrorArcsec": 0.04
+        },
+        {
+          "hip": 69673,
+          "name": "Arcturus",
+          "mag": -0.05,
+          "zenithAltDeg": 49.855,
+          "zenithAzDeg": 233.1099,
+          "stellariumAltDeg": 49.855,
+          "stellariumAzDeg": 233.1099,
+          "angularErrorDeg": 0.00004,
+          "angularErrorArcsec": 0.14
+        },
+        {
+          "hip": 11767,
+          "name": "Polaris",
+          "mag": 1.97,
+          "zenithAltDeg": 48.4265,
+          "zenithAzDeg": 359.7655,
+          "stellariumAltDeg": 48.4265,
+          "stellariumAzDeg": 359.7655,
+          "angularErrorDeg": 0.00004,
+          "angularErrorArcsec": 0.14
+        }
+      ]
+    }
+  ]
+}
